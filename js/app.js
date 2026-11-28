@@ -26,6 +26,11 @@ class App {
     // AudioContext dùng chung (bản gốc tạo mới mỗi tiếng -> rò rỉ + dễ bị trình duyệt chặn)
     this.audioCtx = null;
 
+    // Nhạc nền: phát lặp, âm lượng nhỏ; chỉ bắt đầu sau thao tác của người chơi
+    this.bgm = document.getElementById("bgm");
+    if (this.bgm) this.bgm.volume = 0.35;
+    this.bgmStarted = false;
+
     // Gắn sự kiện
     this.bindEvents();
 
@@ -42,10 +47,16 @@ class App {
       if (e.key === "Enter") this.start();
     });
 
-    // Toggle âm thanh
+    // Toggle âm thanh (cả tiếng hiệu ứng lẫn nhạc nền)
     document.getElementById("sound-toggle").onclick = () => {
       const enabled = this.state.toggleSound();
       document.getElementById("sound-toggle").textContent = enabled ? "🔊" : "🔇";
+      if (!this.bgm) return;
+      if (enabled) {
+        if (this.bgmStarted) this.playBgm();
+      } else {
+        this.bgm.pause();
+      }
     };
 
     // Nút chặng 2
@@ -61,8 +72,19 @@ class App {
     const input = document.getElementById("player-name").value;
     this.state.setPlayerName(input);
     if (this.state.soundEnabled) this.playTone(523.25, "triangle", 0.2);
+    // Bắt đầu nhạc nền (đúng thời điểm người chơi đã chạm vào web nên không bị chặn autoplay)
+    this.bgmStarted = true;
+    if (this.state.soundEnabled) this.playBgm();
     this.stageManager.initStage1();
     this.stageManager.showScreen("screen-1", "🌼 Chặng 1/3: Bói Hoa");
+  }
+
+  playBgm() {
+    if (!this.bgm) return;
+    try {
+      const p = this.bgm.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    } catch (e) { /* trình duyệt chặn thì bỏ qua, tiếng hiệu ứng vẫn chạy */ }
   }
 
   onCorrect(q) {

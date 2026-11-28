@@ -27,3 +27,12 @@ nội dung tin nhắn và báo người chơi tự gửi thay vì mở link hỏ
 ## Mã khóa
 2250 — góp bởi Toán (2), Lý (2), Hóa (5), Anh (0). Câu Văn không góp số,
 chỉ thả mảnh giấy bí ẩn.
+
+## Nhạc nền
+File `audio/bgm.mp3` (bản mp3 chuyển từ file .weba gốc cho tương thích
+iOS Safari), phát lặp ở âm lượng 35% sau khi bấm "Bắt đầu ôn tập";
+nút 🔊 tắt/bật cả nhạc nền lẫn tiếng hiệu ứng.
+Lưu ý: file mp3 là file nhị phân nên không đẩy được qua công cụ push
+GitHub của Muse — bản chạy nhạc đầy đủ là bản Netlify
+(tram-on-thi-hk1.netlify.app, deploy bằng zip). Bản GitHub Pages vẫn
+chạy bình thường, chỉ thiếu nhạc nền.
