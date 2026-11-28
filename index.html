@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Trạm Ôn Thi HK1 – Nhóm 12A1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="top-bar">
+      <div class="stage-pill" id="stage-label">✨ Trạm Ôn Thi HK1</div>
+      <button class="icon-btn" id="sound-toggle" title="Bật/tắt âm thanh">🔊</button>
+    </div>
+
+    <!-- SCREEN 0: WELCOME - NGỤY TRANG -->
+    <div class="screen active" id="screen-welcome">
+      <div class="card">
+        <div class="emoji-big">📚✏️</div>
+        <h1>Trạm Ôn Thi HK1</h1>
+        <p class="subtitle">Nhóm biên soạn: <b>12A1 Study Group</b></p>
+        <p>Ôn tập nhanh 5 môn Toán – Văn – Lý – Hóa – Anh theo cấu trúc đề THPT mới. Hoàn thành 3 chặng để nhận <b>chứng nhận ôn tập</b> và một <b>món quà bí mật</b> từ người tạo web.</p>
+        <input type="text" id="player-name" placeholder="Nhập tên của cậu..." maxlength="24" />
+        <button class="btn" id="btn-start">Bắt đầu ôn tập 👉</button>
+        <p class="footnote">* Web chỉ dùng cho mục đích ôn tập cá nhân. Không thu thập dữ liệu.</p>
+      </div>
+    </div>
+
+    <!-- SCREEN 1: DAISY -->
+    <div class="screen" id="screen-1">
+      <div class="card">
+        <h2>Chặng 1: Khởi động – Toán &amp; Văn 🌼</h2>
+        <p>Bứt từng cánh hoa để mở câu hỏi ôn tập. Trả lời đúng để nhận điểm.</p>
+        <div class="daisy-box" id="daisy-container">
+          <div class="daisy-center">📖</div>
+        </div>
+        <div id="daisy-status" class="status-text">Còn 2 cánh hoa đang chờ cậu bứt...</div>
+      </div>
+    </div>
+
+    <!-- SCREEN 2: CLAW -->
+    <div class="screen" id="screen-2">
+      <div class="card">
+        <h2>Chặng 2: Luyện tập – Lý &amp; Hóa 🧸</h2>
+        <p>Điều khiển càng gắp tới quả cầu Lý &amp; Hóa để mở câu hỏi.</p>
+        <div class="claw-cabinet">
+          <div class="claw-rail"></div>
+          <div id="claw" style="left: 50%;">
+            <div id="claw-rope"></div>
+            <div class="claw-hook">🪝</div>
+          </div>
+          <div class="capsules">
+            <div class="capsule" id="cap-0" style="background: #FDE4CF;">⚛️<span>Lý</span></div>
+            <div class="capsule" id="cap-1" style="background: #D8F3DC;">🧪<span>Hóa</span></div>
+          </div>
+        </div>
+        <div class="claw-controls">
+          <button class="btn secondary" id="btn-left">⬅️</button>
+          <button class="btn secondary" id="btn-right">➡️</button>
+          <button class="btn" id="btn-grab">GẮP! 🎯</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCREEN 3: SAFE -->
+    <div class="screen" id="screen-3">
+      <div class="card">
+        <h2>Chặng 3: Tổng kết – Tiếng Anh 🔐</h2>
+        <p>Cậu đã gom đủ 3 chữ số từ Toán, Lý, Hóa. Giải nốt câu Tiếng Anh để hoàn thành.</p>
+        <div class="lock-display">
+          <div class="digit-box" id="d-0">?</div>
+          <div class="digit-box" id="d-1">?</div>
+          <div class="digit-box" id="d-2">?</div>
+          <div class="digit-box locked" id="d-3">🔒</div>
+        </div>
+        <button class="btn mint" id="btn-eng">Giải câu Tiếng Anh 🔑</button>
+      </div>
+    </div>
+
+    <!-- SCREEN 4: END -->
+    <div class="screen" id="screen-end">
+      <div class="cert-card">
+        <div class="emoji-big">🎓</div>
+        <h1>Chứng Nhận Hoàn Thành</h1>
+        <p class="cert-name-line">Thí sinh: <span id="cert-name">Cậu</span></p>
+        <p class="cert-desc">Đã hoàn thành 5 câu hỏi ôn tập HK1 lớp 12 (Toán – Văn – Lý – Hóa – Anh).</p>
+        <!-- Phần thư mật & chọn quà sẽ được chèn vào đây bởi RewardManager -->
+      </div>
+    </div>
+
+    <!-- QUESTION MODAL -->
+    <div class="modal-backdrop" id="q-modal">
+      <div class="modal-sheet">
+        <span class="subject-tag" id="q-subject">Môn học</span>
+        <h2 id="q-text">Câu hỏi</h2>
+        <div id="q-options"></div>
+        <div class="feedback-box" id="q-feedback"></div>
+        <button class="btn mint" id="q-next-btn" style="display:none;">Tiếp tục 👉</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load JS theo thứ tự -->
+  <script src="js/questions.js"></script>
+  <script src="js/GameState.js"></script>
+  <script src="js/QuestionEngine.js"></script>
+  <script src="js/StageManager.js"></script>
+  <script src="js/RewardManager.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

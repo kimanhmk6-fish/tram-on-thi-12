@@ -1,0 +1,27 @@
+# Trạm Ôn Thi HK1 – Nhóm 12A1
+
+Web ôn thi "bí ẩn": ban đầu trông như web ôn thi HK1 lớp 12 nghiêm túc, giải xong 3 chặng mới lộ thư mật + chọn quà.
+
+## Chạy local
+Mở `index.html` bằng Live Server (VS Code) hoặc `npx serve .`
+
+## Cấu trúc
+```
+index.html
+css/style.css
+js/questions.js       dữ liệu câu hỏi, thư mật, quà
+js/GameState.js       trạng thái game
+js/QuestionEngine.js  hiển thị & chấm câu hỏi
+js/StageManager.js    3 chặng + mã khóa
+js/RewardManager.js   màn kết & chọn quà
+js/app.js             khởi tạo
+```
+
+## Trước khi gửi cho "người ấy"
+Thay `CONTACT_LINK` trong `js/questions.js` bằng link Messenger thật
+(`https://m.me/<username>`). Nếu để nguyên placeholder, web sẽ copy sẵn
+nội dung tin nhắn và báo người chơi tự gửi thay vì mở link hỏng.
+
+## Mã khóa
+2250 — góp bởi Toán (2), Lý (2), Hóa (5), Anh (0). Câu Văn không góp số,
+chỉ thả mảnh giấy bí ẩn.
