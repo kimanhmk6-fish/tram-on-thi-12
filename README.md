@@ -18,8 +18,10 @@ js/app.js             khởi tạo
 ```
 
 ## Trước khi gửi cho "người ấy"
-Thay `CONTACT_LINK` trong `js/questions.js` bằng link Messenger thật
-(`https://m.me/<username>`). Nếu để nguyên placeholder, web sẽ copy sẵn
+`CONTACT_LINK` trong `js/questions.js` đã gắn link Messenger thật của
+người tạo web (`messenger.com/t/<ID Facebook>` — tài khoản chưa đặt
+username nên không dùng dạng `m.me/<username>`). Muốn đổi người nhận thì
+thay ID trong link. Nếu để placeholder `your.username`, web sẽ copy sẵn
 nội dung tin nhắn và báo người chơi tự gửi thay vì mở link hỏng.
 
 ## Mã khóa

@@ -3,8 +3,9 @@
 // Nhóm biên soạn: "12A1 Study Group" (ngụy trang)
 // ==========================================================
 
-const CONTACT_LINK = "https://m.me/your.username";
-// ⚠️ THAY your.username bằng username Messenger của bạn
+const CONTACT_LINK = "https://www.messenger.com/t/100019310386735";
+// Link nhắn tin của người tạo web (theo ID Facebook, vì tài khoản chưa đặt username
+// nên m.me/<username> không dùng được; messenger.com/t/<id> mở đúng cuộc trò chuyện)
 
 const QUESTIONS = {
   math_01: {
