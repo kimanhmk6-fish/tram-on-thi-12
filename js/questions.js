@@ -32,7 +32,7 @@ const QUESTIONS = {
     digitSlot: null,
     correctMsg: "✓ Đúng rồi! 'Mặt trời chân lý' là ẩn dụ — lý tưởng cách mạng được gọi tên qua hình ảnh mặt trời.",
     wrongHint: "Gợi ý: Hai đối tượng ở đây không đứng cạnh nhau kiểu 'là' để so sánh, mà một hình ảnh được dùng để gọi tên hình ảnh kia. Thử lại nhé!",
-    secretNote: "📜 Mảnh giấy lạ: 'Nếu cậu đang đọc dòng này... thì cậu đang đi đúng hướng rồi đấy. — Một người bạn cùng lớp'"
+    secretNote: "📜 Mảnh giấy lạ: 'Nếu cậu đang đọc dòng này... thì cậu đang đi đúng hướng rồi đấy. — Một người bạn'"
   },
   phy_01: {
     id: "phy_01",
