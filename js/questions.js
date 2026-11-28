@@ -89,7 +89,7 @@ const SECRET_LETTER = {
     "Không có gì to tát đâu. Chỉ là...",
     "người đó muốn tặng cậu một món quà nhỏ, khiến cho ngày nhàm chán hôm nay trở nên vui hơn",
     "và muốn cậu tự chọn. 🥺",
-    "— Meo meo"
+    "— Cá"
   ]
 };
 
@@ -123,7 +123,7 @@ const REWARDS = [
     id: "wish",
     icon: "⭐",
     title: "Điều ước của cậu",
-    desc: "Cậu được yêu cầu 1 điều (trong khả năng của người tạo web). Không gặp mặt trực tiếp, không gì quá đáng nha 😌",
+    desc: "Cậu được yêu cầu 1 điều (trong khả năng của người tạo web). Không gì quá đáng nha 😌",
     action: "Nhắn tin điều ước ⭐"
   }
 ];
