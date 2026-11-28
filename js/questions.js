@@ -25,13 +25,13 @@ const QUESTIONS = {
     id: "lit_01",
     subject: "📖 Ngữ Văn – Thơ Hiện Đại",
     badge: "#FFC8DD",
-    text: "Trong câu: 'Chờ một người, chờ một mùa hoa nở, chờ cả những điều chưa từng được nói thành lời', biện pháp tu từ chính được sử dụng là gì?",
-    options: ["Ẩn dụ", "Điệp ngữ", "Hoán dụ", "Nói quá"],
+    text: "Trong câu: 'Nơi có cậu, mùa hè cũng hóa dịu dàng; nơi có cậu, ngày mưa cũng thành thơ; nơi có cậu, một ngày bình thường cũng đủ để nhớ cả đời', biện pháp tu từ chính được sử dụng là gì?",
+    options: ["Ẩn dụ", "Điệp ngữ", "Nhân hóa", "Nói quá"],
     correct: 1,
     digit: null, // câu Văn không góp chữ số vào mã khóa
     digitSlot: null,
-    correctMsg: "✓ Đúng rồi! Từ 'chờ' được lặp đi lặp lại để nhấn mạnh nỗi mong ngóng — đó là điệp ngữ đấy.",
-    wrongHint: "Gợi ý: Đếm xem từ nào được lặp lại nhiều lần trong câu, lặp như thế để nhấn mạnh điều gì. Thử lại nhé!",
+    correctMsg: "✓ Đúng rồi! Cụm 'nơi có cậu' được lặp nguyên vẹn ở đầu cả 3 vế câu — đó là điệp ngữ (điệp cấu trúc), các hình ảnh ẩn dụ trong câu chỉ là yếu tố phụ.",
+    wrongHint: "Gợi ý: Câu này có cả hình ảnh ẩn dụ, nhưng để ý cụm từ nào được lặp lại nguyên vẹn ở đầu mỗi vế — phép tu từ chủ đạo nằm ở chỗ đó. Thử lại nhé!",
     secretNote: "📜 Mảnh giấy lạ: 'Nếu cậu đang đọc dòng này... thì cậu đang đi đúng hướng rồi đấy. — Một người bạn'"
   },
   phy_01: {
