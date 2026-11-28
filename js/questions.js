@@ -25,13 +25,13 @@ const QUESTIONS = {
     id: "lit_01",
     subject: "📖 Ngữ Văn – Thơ Hiện Đại",
     badge: "#FFC8DD",
-    text: "Trong câu thơ 'Mặt trời chân lý chói qua tim' (Từ ấy – Tố Hữu), hình ảnh 'mặt trời chân lý' sử dụng biện pháp tu từ nào?",
-    options: ["Hoán dụ", "Ẩn dụ", "Nói giảm nói tránh", "Điệp ngữ"],
+    text: "Trong câu: 'Chờ một người, chờ một mùa hoa nở, chờ cả những điều chưa từng được nói thành lời', biện pháp tu từ chính được sử dụng là gì?",
+    options: ["Ẩn dụ", "Điệp ngữ", "Hoán dụ", "Nói quá"],
     correct: 1,
     digit: null, // câu Văn không góp chữ số vào mã khóa
     digitSlot: null,
-    correctMsg: "✓ Đúng rồi! 'Mặt trời chân lý' là ẩn dụ — lý tưởng cách mạng được gọi tên qua hình ảnh mặt trời.",
-    wrongHint: "Gợi ý: Hai đối tượng ở đây không đứng cạnh nhau kiểu 'là' để so sánh, mà một hình ảnh được dùng để gọi tên hình ảnh kia. Thử lại nhé!",
+    correctMsg: "✓ Đúng rồi! Từ 'chờ' được lặp đi lặp lại để nhấn mạnh nỗi mong ngóng — đó là điệp ngữ đấy.",
+    wrongHint: "Gợi ý: Đếm xem từ nào được lặp lại nhiều lần trong câu, lặp như thế để nhấn mạnh điều gì. Thử lại nhé!",
     secretNote: "📜 Mảnh giấy lạ: 'Nếu cậu đang đọc dòng này... thì cậu đang đi đúng hướng rồi đấy. — Một người bạn'"
   },
   phy_01: {
@@ -64,13 +64,13 @@ const QUESTIONS = {
     id: "eng_01",
     subject: "🌍 Tiếng Anh – Past Perfect",
     badge: "#E2ECE9",
-    text: "Choose the correct answer: By the time we arrived at the exam hall, the other candidates _______ their papers for half an hour.",
-    options: ["have been doing", "do", "had been doing", "will be doing"],
-    correct: 2,
+    text: "Choose the correct answer: Long before anyone noticed, he _______ that song in secret for weeks, saving it for one special person.",
+    options: ["has been practising", "had been practising", "practises", "will practise"],
+    correct: 1,
     digit: "0",
     digitSlot: 3, // chữ số cuối của mã khóa
-    correctMsg: "✓ Perfect! 'By the time + quá khứ đơn' và hành động kéo dài liên tục trước đó → quá khứ hoàn thành tiếp diễn.",
-    wrongHint: "Gợi ý: Mốc 'By the time we arrived' ở quá khứ đơn, hành động kia bắt đầu trước và kéo dài tới mốc đó (có 'for half an hour') → cần thì quá khứ hoàn thành tiếp diễn.",
+    correctMsg: "✓ Perfect! Hành động luyện tập bắt đầu và kéo dài liên tục trước một thời điểm trong quá khứ → quá khứ hoàn thành tiếp diễn.",
+    wrongHint: "Gợi ý: 'Long before...' + 'for weeks' cho thấy hành động kéo dài liên tục trước một mốc quá khứ → cần thì quá khứ hoàn thành tiếp diễn (had been + V-ing).",
     secretNote: null
   }
 };
