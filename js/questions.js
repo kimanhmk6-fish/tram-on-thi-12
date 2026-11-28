@@ -10,67 +10,67 @@ const CONTACT_LINK = "https://www.messenger.com/t/100019310386735";
 const QUESTIONS = {
   math_01: {
     id: "math_01",
-    subject: "📐 Toán Học – Hàm Số",
+    subject: "📐 Toán Học – Tiệm Cận",
     badge: "#BDE0FE",
-    text: "Cho hàm số y = x³ - 3x + 2. Đồ thị hàm số này có bao nhiêu điểm cực trị?",
-    options: ["0 điểm", "1 điểm", "2 điểm", "3 điểm"],
+    text: "Đồ thị hàm số y = (2x - 1) / (x² - 3x + 2) có bao nhiêu đường tiệm cận đứng?",
+    options: ["0 đường", "1 đường", "2 đường", "3 đường"],
     correct: 2,
     digit: "2",
     digitSlot: 0, // chữ số thứ 1 của mã khóa
-    correctMsg: "✓ Chính xác! Kiến thức ứng dụng đạo hàm khảo sát hàm số của cậu vững ghê.",
-    wrongHint: "Gợi ý của thầy: Đạo hàm y' = 3x² - 3 = 0 có 2 nghiệm phân biệt x = ±1. Thử lại nha!",
+    correctMsg: "✓ Chính xác! Mẫu số có 2 nghiệm x = 1, x = 2 và tử số tại hai điểm đó đều khác 0, nên có 2 tiệm cận đứng.",
+    wrongHint: "Gợi ý của thầy: Giải mẫu số x² - 3x + 2 = 0 được x = 1 và x = 2; kiểm tra tiếp tử số tại 2 điểm này có bằng 0 không. Thử lại nha!",
     secretNote: null
   },
   lit_01: {
     id: "lit_01",
-    subject: "📖 Ngữ Văn – Đọc Hiểu",
+    subject: "📖 Ngữ Văn – Thơ Hiện Đại",
     badge: "#FFC8DD",
-    text: "Trong câu: 'Trái tim tớ là một hàm số liên tục, giới hạn luôn hướng về cậu', biện pháp tu từ chính được sử dụng là gì?",
-    options: ["Hoán dụ", "So sánh", "Nói giảm nói tránh", "Điệp ngữ"],
+    text: "Trong câu thơ 'Mặt trời chân lý chói qua tim' (Từ ấy – Tố Hữu), hình ảnh 'mặt trời chân lý' sử dụng biện pháp tu từ nào?",
+    options: ["Hoán dụ", "Ẩn dụ", "Nói giảm nói tránh", "Điệp ngữ"],
     correct: 1,
     digit: null, // câu Văn không góp chữ số vào mã khóa
     digitSlot: null,
-    correctMsg: "✓ Đúng rồi! Cậu tinh ý ghê, nhận ra phép so sánh qua từ 'là'.",
-    wrongHint: "Gợi ý: Để ý từ 'là' nối hai vế hình ảnh với nhau. Thử lại nhé!",
+    correctMsg: "✓ Đúng rồi! 'Mặt trời chân lý' là ẩn dụ — lý tưởng cách mạng được gọi tên qua hình ảnh mặt trời.",
+    wrongHint: "Gợi ý: Hai đối tượng ở đây không đứng cạnh nhau kiểu 'là' để so sánh, mà một hình ảnh được dùng để gọi tên hình ảnh kia. Thử lại nhé!",
     secretNote: "📜 Mảnh giấy lạ: 'Nếu cậu đang đọc dòng này... thì cậu đang đi đúng hướng rồi đấy. — Một người bạn cùng lớp'"
   },
   phy_01: {
     id: "phy_01",
     subject: "⚛️ Vật Lý – Khí Lý Tưởng",
     badge: "#FDE4CF",
-    text: "Nén đẳng nhiệt một khối khí lý tưởng để thể tích giảm đi một nửa thì áp suất khí sẽ tăng lên mấy lần?",
-    options: ["2 lần", "3 lần", "4 lần", "Không đổi"],
+    text: "Một khối khí lý tưởng được đun nóng đẳng áp từ 27°C lên 327°C. Thể tích của khối khí tăng lên bao nhiêu lần so với ban đầu?",
+    options: ["2 lần", "11 lần", "12 lần", "1,5 lần"],
     correct: 0,
     digit: "2",
     digitSlot: 1, // chữ số thứ 2 của mã khóa
-    correctMsg: "✓ Chuẩn! Định luật Boyle áp dụng đúng rồi.",
-    wrongHint: "Gợi ý: p₁V₁ = p₂V₂. V giảm 2 lần thì p tăng 2 lần nhé!",
+    correctMsg: "✓ Chuẩn! Đổi sang Kelvin: 300K → 600K, đẳng áp nên V tỉ lệ với T, thể tích tăng 2 lần.",
+    wrongHint: "Gợi ý: Đẳng áp thì V₁/T₁ = V₂/T₂, nhưng T phải tính bằng Kelvin (K = °C + 273), đừng chia thẳng 327 cho 27 nhé!",
     secretNote: null
   },
   chem_01: {
     id: "chem_01",
-    subject: "🧪 Hóa Học – Carbohydrate",
+    subject: "🧪 Hóa Học – Peptit",
     badge: "#D8F3DC",
-    text: "Phân tử Glucose (C₆H₁₂O₆) ở dạng mạch hở có bao nhiêu nhóm chức hydroxyl (-OH)?",
-    options: ["3 nhóm", "4 nhóm", "5 nhóm", "6 nhóm"],
+    text: "Một hexapeptit mạch hở (tạo từ các α-amino axit) có bao nhiêu liên kết peptit trong phân tử?",
+    options: ["3 liên kết", "4 liên kết", "5 liên kết", "6 liên kết"],
     correct: 2,
     digit: "5",
     digitSlot: 2, // chữ số thứ 3 của mã khóa
-    correctMsg: "✓ Đúng rồi! Cấu trúc Glucose nắm chắc ghê.",
-    wrongHint: "Gợi ý: Glucose gồm 1 nhóm -CHO và 5 nhóm -OH gắn trên 5 C còn lại.",
+    correctMsg: "✓ Đúng rồi! 6 gốc amino axit nối nhau bằng 5 liên kết peptit (số liên kết = số gốc − 1).",
+    wrongHint: "Gợi ý: Cứ 2 gốc amino axit kề nhau nối bằng 1 liên kết peptit. Hexapeptit có 6 gốc thì có bao nhiêu khoảng nối?",
     secretNote: "📜 Mảnh giấy lạ (2): 'Cậu có để ý... web này không có quảng cáo không? Vì nó không phải web ôn thi bình thường. — Vẫn là người bạn đó'"
   },
   eng_01: {
     id: "eng_01",
-    subject: "🌍 Tiếng Anh – Unit 1: Life Stories",
+    subject: "🌍 Tiếng Anh – Past Perfect",
     badge: "#E2ECE9",
-    text: "Chọn đáp án đúng: While I _______ for the exam, my crush suddenly sent me a cute message.",
-    options: ["studied", "was studying", "have studied", "am studying"],
-    correct: 1,
+    text: "Choose the correct answer: By the time we arrived at the exam hall, the other candidates _______ their papers for half an hour.",
+    options: ["have been doing", "do", "had been doing", "will be doing"],
+    correct: 2,
     digit: "0",
     digitSlot: 3, // chữ số cuối của mã khóa
-    correctMsg: "✓ Perfect! Quá khứ tiếp diễn dùng đúng chỗ rồi.",
-    wrongHint: "Gợi ý: Hành động đang diễn ra trong quá khứ (sau While) → quá khứ tiếp diễn.",
+    correctMsg: "✓ Perfect! 'By the time + quá khứ đơn' và hành động kéo dài liên tục trước đó → quá khứ hoàn thành tiếp diễn.",
+    wrongHint: "Gợi ý: Mốc 'By the time we arrived' ở quá khứ đơn, hành động kia bắt đầu trước và kéo dài tới mốc đó (có 'for half an hour') → cần thì quá khứ hoàn thành tiếp diễn.",
     secretNote: null
   }
 };
@@ -85,11 +85,11 @@ const SECRET_LETTER = {
     "Chào cậu,",
     "Nếu cậu đọc được dòng này, nghĩa là cậu đã giải xong cả 3 chặng.",
     "Thật ra... web này không phải của nhóm 12A1 nào cả.",
-    "Chỉ có 1 người làm nó. Và người đó... đã lén đặt tên cậu vào ô 'người chơi'.",
+    "Có một người... đã lén đặt tên cậu vào ô 'người chơi'.",
     "Không có gì to tát đâu. Chỉ là...",
-    "người đó muốn tặng cậu một món quà nhỏ,",
-    "và muốn cậu tự chọn — vì người đó không dám gặp trực tiếp. 🥺",
-    "— Người tạo web (cậu đoán ra rồi đấy)"
+    "người đó muốn tặng cậu một món quà nhỏ, khiến cho ngày nhàm chán hôm nay trở nên vui hơn",
+    "và muốn cậu tự chọn. 🥺",
+    "— Meo meo"
   ]
 };
 
