@@ -109,7 +109,7 @@ const REWARDS = [
     id: "game",
     icon: "🎮",
     title: "Chơi game chung 1 tối",
-    desc: "Lên sóng Liên Quân / Valorant / Roblox cùng nhau 1 tối cuối tuần. Voice chat, cười xỉu.",
+    desc: "Chơi game online chung với nhau 1 tối cuối tuần. Voice chat, cười xỉu.",
     action: "Nhắn tin hẹn giờ chơi 🎮"
   },
   {
